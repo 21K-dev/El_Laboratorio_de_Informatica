@@ -2,7 +2,8 @@
 
 Programa en consola que permite auditar los equipos de un laboratorio de informática mediante clases, objetos y vectores en C++, ayudando a registrar los equipos y controlar su uso.
 
-**Estudiante:** Kelvin Alberto Santana Beltré | **Matrícula:** 2025-2485
+**Estudiante:** Kelvin Alberto Santana Beltré.
+**Matrícula:** 2025-2485
 
 ---
 
@@ -10,7 +11,7 @@ Programa en consola que permite auditar los equipos de un laboratorio de inform�
 
 - **Entrada:** Cantidad de equipos a registrar (mínimo 3), código, marca y memoria RAM de cada computadora, además de la opción del menú y el número de equipo a gestionar.
 - **Proceso:** Valida el mínimo de equipos y que la memoria RAM sea mayor que cero; instancia objetos de la clase `Computadora` (iniciando disponibles y sin daños), los almacena en un `vector` con `push_back()` y controla sus estados (disponible, ocupado o dañado) según las operaciones del menú.
-- **Salida:** Ficha detallada de un equipo o listado general de todos los equipos con su estado actual, junto con mensajes de confirmación o error cuando una operación no puede realizarse.
+- **Salida:** Ficha de un equipo o listado general de todos los equipos con su estado actual, junto con mensajes de estado.
 
 ## Estructuras utilizadas
 
